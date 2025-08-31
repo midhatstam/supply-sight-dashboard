@@ -1,0 +1,147 @@
+.layout {
+  min-height: 100vh;
+}
+
+.header {
+  padding: 0;
+  height: auto;
+}
+
+.content {
+  background-color: #f9fafb;
+}
+
+.footer {
+  text-align: center;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.dashboardContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.dashboardSpace {
+  width: 100%;
+}
+
+.productsCard {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.productsTitle {
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+}
+
+.productsHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.productsCount {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.productsCountBold {
+  font-weight: 500;
+}
+
+.productName {
+  font-weight: 600;
+  color: #111827;
+}
+
+.productId {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.stockValue {
+  font-weight: 700;
+}
+
+.demandValue {
+  font-weight: 700;
+}
+
+.filterDropdown {
+  padding: 8px;
+}
+
+.filterInput {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+}
+
+.filterButtons {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.filterSearchButton {
+  padding: 4px 12px;
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.filterResetButton {
+  padding: 4px 12px;
+  background-color: #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.emptyState {
+  padding: 64px 0;
+  text-align: center;
+  color: #6b7280;
+}
+
+.emptyStateIcon {
+  font-size: 60px;
+  margin-bottom: 24px;
+}
+
+.emptyStateTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.emptyStateDescription {
+  font-size: 16px;
+}
+
+.errorLayout {
+  min-height: 100vh;
+}
+
+.errorContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.criticalRow {
+  background-color: rgba(255, 77, 79, 0.08) !important;
+}
+
+.criticalRow:hover {
+  background-color: rgba(255, 77, 79, 0.12) !important;
+}

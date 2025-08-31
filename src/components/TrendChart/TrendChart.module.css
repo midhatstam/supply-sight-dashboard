@@ -1,0 +1,91 @@
+.loadingCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+  margin-bottom: 24px;
+}
+
+.loadingHeader {
+  margin-bottom: 24px;
+}
+
+.skeletonTitle {
+  width: 300px;
+  height: 32px;
+}
+
+.skeletonSubtitle {
+  width: 200px;
+  height: 20px;
+  margin-top: 8px;
+}
+
+.skeletonChart {
+  width: 100%;
+  height: 320px;
+}
+
+.skeletonChartPlaceholder {
+  width: 100%;
+  height: 320px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.chartCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+  margin-bottom: 24px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.chartHeader {
+  margin-bottom: 24px;
+}
+
+.headerSpace {
+  margin-bottom: 8px;
+}
+
+.chartIcon {
+  font-size: 24px;
+  color: #1890ff;
+}
+
+.chartTitle {
+  margin: 0 !important;
+  color: #262626;
+}
+
+.chartContainer {
+  height: 320px;
+}
+
+.emptyState {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafafa;
+  border-radius: 8px;
+  border: 2px dashed #d9d9d9;
+}
+
+.emptyStateContent {
+  text-align: center;
+}
+
+.emptyStateIcon {
+  font-size: 48px;
+  color: #d9d9d9;
+  margin-bottom: 16px;
+}
+
+.emptyStateTitle {
+  font-size: 16px;
+}
+
+.emptyStateSubtitle {
+  font-size: 14px;
+}

@@ -1,0 +1,62 @@
+.container {
+  background-color: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.form {
+  width: 100%;
+}
+
+.filtersWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+@media (min-width: 1024px) {
+  .filtersWrapper {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.filtersSpace {
+  flex: 1;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.searchInput {
+  min-width: 270px;
+}
+
+.warehouseSelect {
+  min-width: 200px;
+}
+
+.statusSelect {
+  min-width: 180px;
+}
+
+.searchIcon {
+  color: #9ca3af;
+}
+
+.filterIcon {
+  color: #9ca3af;
+}
+
+.clearSection {
+  align-items: center;
+}
+
+.activeFiltersText {
+  font-size: 14px;
+  color: #6b7280;
+}

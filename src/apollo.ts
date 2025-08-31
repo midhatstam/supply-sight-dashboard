@@ -1,0 +1,73 @@
+import { ApolloClient, InMemoryCache, createHttpLink, gql } from '@apollo/client';
+
+const httpLink = createHttpLink({
+  uri: 'http://localhost:4000/',
+});
+
+export const client = new ApolloClient({
+  link: httpLink,
+  cache: new InMemoryCache(),
+  defaultOptions: {
+    watchQuery: {
+      errorPolicy: 'all'
+    },
+    query: {
+      errorPolicy: 'all'
+    }
+  }
+});
+
+export const GET_PRODUCTS = gql`
+  query GetProducts($search: String, $status: String, $warehouse: String) {
+    products(search: $search, status: $status, warehouse: $warehouse) {
+      id
+      name
+      sku
+      warehouse
+      stock
+      demand
+    }
+  }
+`;
+
+export const GET_WAREHOUSES = gql`
+  query GetWarehouses {
+    warehouses {
+      code
+      name
+      city
+      country
+    }
+  }
+`;
+
+export const GET_KPIS = gql`
+  query GetKPIs($range: String!) {
+    kpis(range: $range) {
+      date
+      stock
+      demand
+    }
+  }
+`;
+
+export const UPDATE_DEMAND = gql`
+  mutation UpdateDemand($id: ID!, $demand: Int!) {
+    updateDemand(id: $id, demand: $demand) {
+      id
+      name
+      demand
+    }
+  }
+`;
+
+export const TRANSFER_STOCK = gql`
+  mutation TransferStock($id: ID!, $from: String!, $to: String!, $qty: Int!) {
+    transferStock(id: $id, from: $from, to: $to, qty: $qty) {
+      id
+      name
+      warehouse
+      stock
+    }
+  }
+`;
